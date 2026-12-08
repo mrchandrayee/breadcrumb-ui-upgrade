@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium interactive breadcrumb navigation UI.">
+<title>Breadcrumb UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>BREADCRUMB<br>UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="example">
+    <h2>BASIC BREADCRUMB UI</h2>
+    <nav class="breadcrumb basic-breadcrumb" aria-label="Basic breadcrumb">
+      <a href="#dashboard" data-crumb="Dashboard">Dashboard</a>
+      <span class="separator">/</span>
+      <a href="#users" data-crumb="Users">Users</a>
+      <span class="separator">/</span>
+      <a href="#user-details" data-crumb="User Details" aria-current="page">User Details</a>
+    </nav>
+    <p class="feedback" id="basicFeedback" aria-live="polite"></p>
+  </section>
+
+  <section class="example premium-example">
+    <h2>PREMIUM BREADCRUMB UI</h2>
+    <nav class="breadcrumb premium-breadcrumb" aria-label="Premium breadcrumb">
+      <a class="premium-crumb" href="#dashboard" data-crumb="Dashboard">
+        <span class="crumb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg></span>
+        <span>Dashboard</span>
+      </a>
+      <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <a class="premium-crumb" href="#users" data-crumb="Users">
+        <span class="crumb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></svg></span>
+        <span>Users</span>
+      </a>
+      <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      <a class="premium-crumb active" href="#user-details" data-crumb="User Details" aria-current="page">
+        <span class="crumb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span>
+        <span>User Details</span>
+      </a>
+    </nav>
+    <p class="feedback" id="premiumFeedback" aria-live="polite"></p>
+  </section>
+
+  <section class="code-panels" aria-label="HTML and CSS source previews">
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>HTML</b></header>
+      <pre><code>&lt;nav class="breadcrumb"&gt;
+  &lt;a href="#" class="breadcrumb-item"&gt;
+    Dashboard
+  &lt;/a&gt;
+  &lt;span class="separator"&gt;/&lt;/span&gt;
+  &lt;a href="#" class="breadcrumb-item"&gt;
+    Users
+  &lt;/a&gt;
+  &lt;span class="separator"&gt;/&lt;/span&gt;
+  &lt;a href="#" class="breadcrumb-item active"&gt;
+    User Details
+  &lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+    </article>
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>CSS</b></header>
+      <pre><code>.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px
+    rgba(0,0,0,.05);
+}
+.breadcrumb-item {
+  color: #6b7280;
+  text-decoration: none;
+}
+.breadcrumb-item.active {
+  color: #7c3aed;
+  font-weight: 600;
+}</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
